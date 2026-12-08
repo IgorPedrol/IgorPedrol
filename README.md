@@ -14,7 +14,7 @@ Sou um desenvolvedor focado no ecossistema Back-end, com grande paixão por arqu
 * 🚀 **Foco Atual:** Aprofundando estudos na construção de **APIs RESTful**, domínio do framework **Spring** e garantia de qualidade de software através de **Testes Integrados utilizando JUnit**.
 * 💡 **Interesses:** Desenvolvimento Back-end, bancos de dados relacionais, arquitetura de software e otimização de regras de negócio.
  
-## 🛠️ Tecnologias e Ferramentas
+## 🛠️ Tecnologias e Ferramentas 
 
 <div align="left">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
