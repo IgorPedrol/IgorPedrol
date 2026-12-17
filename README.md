@@ -1,36 +1,51 @@
 <div align="center">
-  <h1>Olá! Me chamo Igor Pedrol e Seja Bem-vindo ao meu perfil 👋</h1>
-  <h3>Software Engineer | Java | Spring Framework | REST API | SQL</h3>  
+  <h1>Olá! Me chamo Igor Pedrol, seja bem-vindo ao meu perfil 👋</h1>
+  <h3>Software Engineer | Java & Kotlin | Spring Boot | React & TypeScript | SQL</h3>
 </div>
- 
-<hr> 
+
+<hr>
 
 ## 👨‍💻 Sobre Mim
 
-Sou um desenvolvedor focado no ecossistema Back-end, com grande paixão por arquitetar e construir soluções robustas e escaláveis. Minha trajetória acadêmica e prática me impulsiona a buscar continuamente as melhores práticas de desenvolvimento, qualidade de código e arquitetura de software.  
+Sou um desenvolvedor com base sólida no ecossistema Back-end e atuação crescente no desenvolvimento Full-Stack, com paixão por arquitetar e construir aplicações completas, robustas e escaláveis. Minha trajetória acadêmica e prática me impulsiona a buscar continuamente boas práticas de desenvolvimento, qualidade de código e arquitetura de software.
 
 * 🎓 **Educação Superior:** Graduando em Ciência da Computação pela **UTFPR** (Previsão de formação: 2027).
 * 🏫 **Formação Técnica:** Técnico em Análise e Desenvolvimento de Sistemas pela **ETEC Dr. Demétrio Azevedo Junior**.
-* 🚀 **Foco Atual:** Aprofundando estudos na construção de **APIs RESTful**, domínio do framework **Spring** e garantia de qualidade de software através de **Testes Integrados utilizando JUnit**.
-* 💡 **Interesses:** Desenvolvimento Back-end, bancos de dados relacionais, arquitetura de software e otimização de regras de negócio.
- 
-## 🛠️ Tecnologias e Ferramentas 
+* 🚀 **Foco Atual:** Construção de **APIs RESTful** com **Java, Kotlin e Spring Boot**, desenvolvimento de interfaces modernas com **React e TypeScript**, e garantia de qualidade através de **Testes Integrados com JUnit 5**.
+* 💡 **Interesses:** Desenvolvimento Full-Stack, arquitetura de software, bancos de dados relacionais e otimização de regras de negócio.
 
+## 🛠️ Tecnologias e Ferramentas
+
+**Back-end**
 <div align="left">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit" />
-  <img src="https://img.shields.io/badge/PostGreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostGreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge&logo=flyway&logoColor=white" alt="Flyway" />
-  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  
+  <img src="https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit 5" />
 </div>
 
 <br>
 
-## 📬 Como me encontrar  
+**Front-end**
+<div align="left">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+</div>
+
+<br>
+
+**Banco de Dados & Ferramentas**
+<div align="left">
+  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge&logo=flyway&logoColor=white" alt="Flyway" />
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</div>
+
+<br>
+
+## 📬 Como me encontrar
 
 <div align="left">
   <a href="mailto:igorefpedrol@gmail.com">
