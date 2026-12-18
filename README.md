@@ -52,8 +52,8 @@ Sou um desenvolvedor com base sólida no ecossistema Back-end e atuação cresce
 ## 🚀 Projetos em Destaque
 
 <p align="center">
-  <a href="https://github.com/IgorPedrol/Screenmatch"><img src="./assets/card-screenmatch.svg" width="49%" alt="Screenmatch" /></a>
-  <a href="https://github.com/IgorPedrol/Amigo-Secreto"><img src="./assets/card-amigo-secreto.svg" width="49%" alt="Amigo Secreto" /></a>
+  <a href="https://github.com/IgorPedrol/Screenmatch"><img src="./assets/card-screenmatch.svg?v=2" width="49%" alt="Screenmatch" /></a>
+  <a href="https://github.com/IgorPedrol/Amigo-Secreto"><img src="./assets/card-amigo-secreto.svg?v=2" width="49%" alt="Amigo Secreto" /></a>
 </p>
 
 <div align="center">
