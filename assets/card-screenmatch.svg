@@ -57,13 +57,16 @@
 
   <!-- Bottom tech stack pills -->
   <g>
-    <rect x="24" y="152" width="48" height="22" rx="6" fill="#3b82f6" fill-opacity="0.12" stroke="#60a5fa" stroke-opacity="0.35" stroke-width="1" />
-    <text x="48" y="166.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#93c5fd">Java</text>
+    <rect x="24" y="152" width="44" height="22" rx="6" fill="#3b82f6" fill-opacity="0.12" stroke="#60a5fa" stroke-opacity="0.35" stroke-width="1" />
+    <text x="46" y="166.5" text-anchor="middle" class="mono" font-size="10" font-weight="500" fill="#93c5fd">Java</text>
 
-    <rect x="80" y="152" width="92" height="22" rx="6" fill="#3b82f6" fill-opacity="0.12" stroke="#60a5fa" stroke-opacity="0.35" stroke-width="1" />
-    <text x="126" y="166.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#93c5fd">Spring Boot</text>
+    <rect x="74" y="152" width="84" height="22" rx="6" fill="#3b82f6" fill-opacity="0.12" stroke="#60a5fa" stroke-opacity="0.35" stroke-width="1" />
+    <text x="116" y="166.5" text-anchor="middle" class="mono" font-size="10" font-weight="500" fill="#93c5fd">Spring Boot</text>
 
-    <rect x="180" y="152" width="74" height="22" rx="6" fill="#3b82f6" fill-opacity="0.12" stroke="#60a5fa" stroke-opacity="0.35" stroke-width="1" />
-    <text x="217" y="166.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#93c5fd">REST API</text>
+    <rect x="164" y="152" width="66" height="22" rx="6" fill="#3b82f6" fill-opacity="0.12" stroke="#60a5fa" stroke-opacity="0.35" stroke-width="1" />
+    <text x="197" y="166.5" text-anchor="middle" class="mono" font-size="10" font-weight="500" fill="#93c5fd">REST API</text>
+
+    <rect x="236" y="152" width="78" height="22" rx="6" fill="#3b82f6" fill-opacity="0.12" stroke="#60a5fa" stroke-opacity="0.35" stroke-width="1" />
+    <text x="275" y="166.5" text-anchor="middle" class="mono" font-size="10" font-weight="500" fill="#93c5fd">PostgreSQL</text>
   </g>
 </svg>
