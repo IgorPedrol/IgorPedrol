@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Olá! Me chamo Igor Pedrol, seja bem-vindo ao meu perfil 👋</h1>
-  <h3>Software Engineer | Java & Kotlin | Spring Boot | React & TypeScript | SQL</h3>
+  <h3>Software Engineer | Java & Kotlin | Spring Boot | REST API | React & TypeScript | SQL</h3>
 </div>
 
 <hr>
