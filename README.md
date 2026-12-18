@@ -49,9 +49,7 @@ Sou um desenvolvedor com base sólida no ecossistema Back-end e atuação cresce
 
 <br>
 
-<p align="center">
-  <img src="./assets/header-projetos.svg" width="100%" alt="ls projetos/ --destaque" />
-</p>
+## 🚀 Projetos em Destaque
 
 <p align="center">
   <a href="https://github.com/IgorPedrol/Screenmatch"><img src="./assets/card-screenmatch.svg" width="49%" alt="Screenmatch" /></a>
