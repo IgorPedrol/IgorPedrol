@@ -49,6 +49,21 @@ Sou um desenvolvedor com base sólida no ecossistema Back-end e atuação cresce
 
 <br>
 
+<p align="center">
+  <img src="./assets/header-projetos.svg" width="100%" alt="ls projetos/ --destaque" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/IgorPedrol/Screenmatch"><img src="./assets/card-screenmatch.svg" width="49%" alt="Screenmatch" /></a>
+  <a href="https://github.com/IgorPedrol/Amigo-Secreto"><img src="./assets/card-amigo-secreto.svg" width="49%" alt="Amigo Secreto" /></a>
+</p>
+
+<div align="center">
+  <a href="https://github.com/IgorPedrol?tab=repositories"><img src="https://img.shields.io/badge/Ver_todos_os_repositórios-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver todos os repositórios" /></a>
+</div>
+
+<br>
+
 ## 📬 Como me encontrar
 
 <div align="left">
