@@ -53,7 +53,7 @@ Sou um desenvolvedor com base sólida no ecossistema Back-end e atuação cresce
 
 <p align="center">
   <a href="https://github.com/IgorPedrol/Screenmatch"><img src="./assets/card-screenmatch.svg?v=2" width="49%" alt="Screenmatch" /></a>
-  <a href="https://github.com/IgorPedrol/Amigo-Secreto"><img src="./assets/card-amigo-secreto.svg?v=2" width="49%" alt="Amigo Secreto" /></a>
+  <a href="https://github.com/IgorPedrol/NoPeek-Secret-Santa"><img src="./assets/card-nopeek-secret-santa.svg" width="49%" alt="NoPeek Secret Santa" /></a>
 </p>
 
 <div align="center">
