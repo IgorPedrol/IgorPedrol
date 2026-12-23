@@ -12,7 +12,7 @@ Sou um desenvolvedor com base sólida no ecossistema Back-end e atuação cresce
 * 🎓 **Educação Superior:** Graduando em Ciência da Computação pela **UTFPR** (Previsão de formação: 2027).
 * 🏫 **Formação Técnica:** Técnico em Análise e Desenvolvimento de Sistemas pela **ETEC Dr. Demétrio Azevedo Junior**.
 * 🚀 **Foco Atual:** Construção de **APIs RESTful** com **Java, Kotlin e Spring Boot**, desenvolvimento de interfaces modernas com **React e TypeScript**, e garantia de qualidade através de **Testes Integrados com JUnit 5**.
-* 💡 **Interesses:** Desenvolvimento Full-Stack, arquitetura de software, bancos de dados relacionais e otimização de regras de negócio.
+* 💡 **Interesses:** Desenvolvimento Full-Stack, arquitetura de software, bancos de dados.
 
 ## 🛠️ Tecnologias e Ferramentas
 
